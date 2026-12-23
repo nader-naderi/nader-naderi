@@ -1,17 +1,23 @@
-### Hi there, its nader again, you can call me NDR 👋
+# Nader Naderi
 
-[![HitCount](http://hits.dwyl.com/nader-naderi/nader-naderi.svg)](http://hits.dwyl.com/nader-naderi/nader-naderi)
+**Gameplay programmer · Unity & C#**  
+Ahvaz, Iran · Open to international roles and relocation · [Email](mailto:2200stellaris@gmail.com)
 
-- 🔭 I’m currently working on "First Person Tactical Shooter" project for Steam.
-- 🌱 I’m currently learning c++ game engine programming and Mastering Unity and C#.
-- 👯 I’m looking to collaborate on GitHub & GitLab
-- 🤔 I’m looking for help with C++ Game Engine Creation.
-- 💬 Ask me about Unity, C#, C++, .NET, Computer Science, Philosophy, Astronomy and History.
-- 📫 How to reach me: 
-    - Telegram  : @ndrVortigaunt
-    - Instagram : @ndr_ndr
-    - E-mail    : 2200stellaris@gmail.com 
-    - Skype     : nader naderi
-- 😄 Pronouns: ... N aa d eee r N aa d ee r ii
-- ⚡ Fun fact: ... I started Game programming at 12 😄
--->
+I build first-person controls, combat systems and tools for designing game AI. I also work with ASP.NET Core and teach C#.
+
+## Current work
+
+[**Good Morning, Sestra**](https://www.indiedb.com/games/good-morning-sestra-sector4) is my science-fiction FPS in Unity 6. My work spans player movement states, weapon handling and recoil, enemy behavior and mission objectives.
+
+## Explore the code
+
+| Project | Where to start |
+| --- | --- |
+| [NDRBehaviourNexus](https://github.com/nader-naderi/NDRBehaviourNexus) | A Unity editor tool for organizing AI behavior into states, actions and transitions. |
+| [The Pirate Wars](https://github.com/nader-naderi/NDRMobileRTS) | An early RTS prototype exploring camera movement and tile selection on an isometric map. |
+| [Arta expression evaluator](https://github.com/nader-naderi/NDR-Expression-Evaluator) | Follow an expression from tokens to a syntax tree and semantic binding in C#. |
+| [Cellular Automata](https://github.com/nader-naderi/Cellular-Automata/tree/HEAD/pattern) | XML pattern examples for studying how simple local rules produce motion. |
+
+## Beyond gameplay
+
+I built **Bondad Studio** to turn JSON scene descriptions into rendered animations. On the web, my projects include [SchoolContest](https://schoolcontest.liara.run/), an online exam system. I use .NET, Docker and GitHub Actions for web development and deployment.
