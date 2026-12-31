@@ -1,6 +1,6 @@
 # Nader Naderi
 
-**Gameplay programmer · Unity & C#**  
+**Software engineer · Gameplay programming · C# / Unity / .NET**  
 Ahvaz, Iran · Open to international roles and relocation · [Email](mailto:2200stellaris@gmail.com)
 
 I build first-person controls, combat systems and tools for designing game AI. I also work with ASP.NET Core and teach C#.
@@ -13,6 +13,7 @@ I build first-person controls, combat systems and tools for designing game AI. I
 
 | Project | Where to start |
 | --- | --- |
+| [SquadRTS](https://github.com/nader-naderi/SquadRTS) | Historical squad-system framework and clearly separated verification branch; structural CI passed, Unity execution pending. |
 | [NDRBehaviourNexus](https://github.com/nader-naderi/NDRBehaviourNexus) | A Unity editor tool for organizing AI behavior into states, actions and transitions. |
 | [The Pirate Wars](https://github.com/nader-naderi/NDRMobileRTS) | An early RTS prototype exploring camera movement and tile selection on an isometric map. |
 | [Arta expression evaluator](https://github.com/nader-naderi/NDR-Expression-Evaluator) | Follow an expression from tokens to a syntax tree and semantic binding in C#. |
