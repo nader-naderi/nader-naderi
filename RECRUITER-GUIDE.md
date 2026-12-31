@@ -19,7 +19,9 @@ A concise entry point for recruiters and technical interviewers. I am a C#/.NET 
 - [Binder](https://github.com/nader-naderi/NDR-Expression-Evaluator/blob/main/Arta/CodeAnalysis/Binding/Binder.cs)
 - [Regression suite](https://github.com/nader-naderi/NDR-Expression-Evaluator/blob/main/Arta.Tests/SyntaxRegressionTests.cs)
 
-**Evidence:** [14 passing syntax regression checks on commit df82ed7d](https://github.com/nader-naderi/NDR-Expression-Evaluator/actions/runs/52945897115). Historical default implementation targets .NET 6; name/assignment evaluation was not verified by that suite. The engine is educational rather than a production language.
+**Run the .NET 10 CLI:** from the repository root, run `dotnet run --project NDRExpressionEvaluator.CodeAnalysis -- --demo` or `dotnet run --project NDRExpressionEvaluator.CodeAnalysis -- --eval "2 + 3 * 4" --tree`. Try `1 / 0` and `x = 1` to inspect the diagnostic exit path.
+
+**Evidence:** [27 passing syntax and evaluation checks on Windows and Linux, exact published CLI output, and diagnostic smoke tests](https://github.com/nader-naderi/NDR-Expression-Evaluator/actions/runs/53024176887) at commit 07e7da1. [Windows demo](https://github.com/nader-naderi/NDR-Expression-Evaluator/actions/runs/53024176887/artifacts/18354915938) · [Linux demo](https://github.com/nader-naderi/NDR-Expression-Evaluator/actions/runs/53024176887/artifacts/18353449869) (requires .NET 10 runtime; artifacts subject to retention). [Merged implementation](https://github.com/nader-naderi/NDR-Expression-Evaluator/pull/3). Names and assignments are deliberately unsupported with diagnostics; this is an expression-only educational prototype, not a production language.
 
 ## 2. Arta Engine 2D — state-machine safety and native startup
 
@@ -67,7 +69,7 @@ bash tools/verify.sh --sanitizers
 
 **Reviewer task:** examine requirements for immutable contest snapshots, per-contest authorization, timed workflows, and transactional persistence. Follow [architecture and verification documentation](https://github.com/nader-naderi/SchoolContest/tree/docs/recruiter-readme). Any running tests must use an isolated disposable database, never the live service or student data.
 
-This repository demonstrates application architecture and verification design; it is not a claim of security certification or independently verified production uptime. No deployment or production audit was performed for this guide.
+This repository demonstrates application architecture and verification design. [Historical CI on 06fb47c](https://github.com/nader-naderi/SchoolContest/actions/runs/50459222772) passed. It is not a claim of security certification, current live availability or independently verified production uptime. No deployment or production audit was performed for this guide.
 
 ## Evidence policy
 
