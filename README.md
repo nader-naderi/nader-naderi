@@ -26,7 +26,7 @@ These are the public repositories I recommend reviewing first. The evidence link
 
 | Project | Engineering focus | Evidence |
 | --- | --- | --- |
-| [Expression Evaluator](https://github.com/nader-naderi/NDR-Expression-Evaluator) | Lexer, parser, syntax trees, semantic binding and evaluation in C# | [27 passing tests on Windows/Linux + runnable CLI demo](https://github.com/nader-naderi/NDR-Expression-Evaluator/actions/runs/53024176887) |
+| [Expression Evaluator](https://github.com/nader-naderi/NDR-Expression-Evaluator) | Lexer, parser, syntax trees, semantic binding and evaluation in C# | [27 passing tests on Windows/Linux + runnable CLI demo](https://github.com/nader-naderi/NDR-Expression-Evaluator/actions/runs/53024423405) |
 | [Arta Engine 2D](https://github.com/nader-naderi/ArtaEngine2D) | Native C++/SFML framework; fixed-timestep loop, state stack and resources | [Windows build, Linux startup and regression checks](https://github.com/nader-naderi/ArtaEngine2D/actions/runs/52946287539) |
 | [NDR Engine · Foundry](https://github.com/nader-naderi/NDREngine/tree/foundry-v1.0.0) | C++20 engine foundation, ECS storage, jobs and headless simulation | [Linux core/sanitizer tests and Windows Debug/Release builds](https://github.com/nader-naderi/NDREngine/actions/runs/52945894999); live renderer not verified |
 | [SquadRTS](https://github.com/nader-naderi/SquadRTS) | Squad architecture, procedural formations and data-driven configuration | [7 structural checks passed](https://github.com/nader-naderi/SquadRTS/actions/runs/52940258075); Unity execution pending |
