@@ -10,6 +10,8 @@ I design and build the systems behind software: gameplay mechanics, simulation a
 
 I hold a B.Sc. in Computer Science and have experience developing independent software projects, client-facing web applications, and programming education.
 
+**For technical hiring teams:** [Engineering review guide — source routes, reproducible checks and limitations](RECRUITER-GUIDE.md).
+
 ## Current development
 
 ### Good Morning, Sestra
@@ -26,7 +28,7 @@ These are the public repositories I recommend reviewing first. The evidence link
 | --- | --- | --- |
 | [Expression Evaluator](https://github.com/nader-naderi/NDR-Expression-Evaluator) | Lexer, parser, syntax trees, semantic binding and evaluation in C# | [14 passing regression tests](https://github.com/nader-naderi/NDR-Expression-Evaluator/actions/runs/52945897115) |
 | [Arta Engine 2D](https://github.com/nader-naderi/ArtaEngine2D) | Native C++/SFML framework; fixed-timestep loop, state stack and resources | [Windows build, Linux startup and regression checks](https://github.com/nader-naderi/ArtaEngine2D/actions/runs/52946287539) |
-| [NDR Engine · Foundry](https://github.com/nader-naderi/NDREngine/tree/foundry-v1.0.0) | C++20 engine foundation, ECS storage, jobs and headless simulation | [Passing core CI](https://github.com/nader-naderi/NDREngine/actions/runs/52945894999); renderer not fully verified |
+| [NDR Engine · Foundry](https://github.com/nader-naderi/NDREngine/tree/foundry-v1.0.0) | C++20 engine foundation, ECS storage, jobs and headless simulation | [Linux core/sanitizer tests and Windows Debug/Release builds](https://github.com/nader-naderi/NDREngine/actions/runs/52945894999); live renderer not verified |
 | [SquadRTS](https://github.com/nader-naderi/SquadRTS/tree/review/testability) | Squad architecture, procedural formations and data-driven configuration | [7 structural checks passed](https://github.com/nader-naderi/SquadRTS/actions/runs/52940258075); Unity execution pending |
 | [SchoolContest](https://github.com/nader-naderi/SchoolContest) | ASP.NET Core MVC examination platform; authorization, timed workflows and transactional persistence | [Architecture and verification pipeline](https://github.com/nader-naderi/SchoolContest/tree/docs/recruiter-readme); project site: [SchoolContest](https://schoolcontest.liara.run/) |
 
