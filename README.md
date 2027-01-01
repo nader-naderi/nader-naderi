@@ -14,6 +14,16 @@ I hold a B.Sc. in Computer Science and have experience developing independent so
 
 ## Current development
 
+### Industrial Dispatch · Featured engineering case study
+
+A playable, data-driven logistics puzzle game in **C# / .NET 10 / MonoGame**. I established the original project and asset pipeline, directed gameplay improvements and playtested iterations; agentic AI implemented and verified subsequent changes. The project makes that collaboration inspectable through public source, versioned case studies and reproducible experiments.
+
+[![Industrial Dispatch v0.7 gameplay](https://raw.githubusercontent.com/nader-naderi/IndustrialDispatch/310eb4c9803d5cdb049022d4134bff070a341c15/docs/media/v07-fair-junction.png)](https://github.com/nader-naderi/IndustrialDispatch)
+
+**v0.7.0 quality checkpoint:** nine playable contracts, deterministic simulation separated from rendering, JSON-driven scenarios, 109 automated tests passing on Windows and Linux, and all 27 stars earned in an automated packaged Linux playthrough. Independent human playtesting and native Windows interactive/audio verification remain outstanding; this is a playable development milestone, not a commercial release.
+
+[Source and project overview](https://github.com/nader-naderi/IndustrialDispatch) · [Windows build (GitHub sign-in required)](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071/artifacts/18385429793) · [CI evidence](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071) · [Quality case study](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/QUALITY_CHECKPOINT.md) · [Architecture](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/ARCHITECTURE.md)
+
 ### Good Morning, Sestra
 
 A science-fiction FPS in development with Unity 6. My work focuses on player movement, state-driven gameplay, combat interactions, enemy behavior and mission-objective systems.
@@ -22,7 +32,7 @@ A science-fiction FPS in development with Unity 6. My work focuses on player mov
 
 ## Start here: selected engineering work
 
-These are the public repositories I recommend reviewing first. The evidence links distinguish tested implementations from historical prototypes.
+Alongside the featured project above, these are the public repositories I recommend reviewing first. The evidence links distinguish tested implementations from historical prototypes.
 
 | Project | Engineering focus | Evidence |
 | --- | --- | --- |
@@ -43,7 +53,7 @@ These are the public repositories I recommend reviewing first. The evidence link
 
 ## Explore my wider portfolio
 
-My GitHub archive contains **80 repositories (49 public)** as of December 2026: original engineering projects, historical prototypes, learning exercises, teaching material and attributed reference code. The map below provides an overview and practical starting points without requiring access to private source.
+My December 2026 portfolio audit covered **80 repositories (49 public)** before the addition of Industrial Dispatch and subsequent portfolio changes: original engineering projects, historical prototypes, learning exercises, teaching material and attributed reference code. The map below provides an overview and practical starting points without requiring access to private source.
 
 | Area | Projects to explore |
 | --- | --- |
