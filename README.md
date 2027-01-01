@@ -2,25 +2,25 @@
 
 **Software Engineer · C# / .NET · Unity Gameplay & Systems Programming**
 
-Ahvaz, Iran · Open to software engineering, gameplay and simulation roles · Open to international opportunities and relocation
+Ahvaz, Iran · Open to international software engineering roles and relocation
 
 [LinkedIn](https://www.linkedin.com/in/nader-naderi-87baba190/) · [IndieDB](https://www.indiedb.com/games/good-morning-sestra-sector4) · [Email](mailto:2200stellaris@gmail.com) · [Repositories](https://github.com/nader-naderi?tab=repositories)
 
-I design and build the systems behind software: gameplay mechanics, simulation and agent behavior, language tooling, reusable engines, and business applications. My core engineering stack is C# and .NET, with Unity for game development and C++ for native systems work. I am particularly interested in the intersection of computer science fundamentals, software architecture, and practical engineering.
+I build gameplay and simulation systems, C#/.NET applications, and language tooling. B.Sc. in Computer Science; independent game development, client-facing web applications and programming education.
 
-I hold a B.Sc. in Computer Science and have experience developing independent software projects, client-facing web applications, and programming education.
+**Start here by role:** [Gameplay and simulation](#industrial-dispatch--featured-engineering-case-study) · [C# language engineering](https://github.com/nader-naderi/NDR-Expression-Evaluator) · [ASP.NET Core software](https://github.com/nader-naderi/SchoolContest/tree/docs/recruiter-readme) · [Native C++](https://github.com/nader-naderi/ArtaEngine2D)
 
-**For technical hiring teams:** [Engineering review guide — source routes, reproducible checks and limitations](RECRUITER-GUIDE.md).
+[Technical interview guide: code paths, run commands, evidence and limitations](RECRUITER-GUIDE.md).
 
 ## Current development
 
 ### Industrial Dispatch · Featured engineering case study
 
-A playable, data-driven logistics puzzle game in **C# / .NET 10 / MonoGame**. I established the original project and asset pipeline, directed gameplay improvements and playtested iterations; agentic AI implemented and verified subsequent changes. The project makes that collaboration inspectable through public source, versioned case studies and reproducible experiments.
+A playable logistics puzzle game built with **C# / .NET 10 / MonoGame**. I established the project and asset pipeline, directed gameplay and playtested iterations; AI agents implemented and verified later changes. Public source, versioned case studies and experiments make this collaboration inspectable.
 
-[![Industrial Dispatch v0.7 gameplay](https://raw.githubusercontent.com/nader-naderi/IndustrialDispatch/310eb4c9803d5cdb049022d4134bff070a341c15/docs/media/v07-fair-junction.png)](https://github.com/nader-naderi/IndustrialDispatch)
+**v0.7.0:** 9 playable contracts · 109 tests passing on Windows and Linux · 27/27 stars in automated packaged Linux playthrough. Deterministic simulation with JSON-driven scenarios. Native Windows interactive/audio verification and independent human playtesting remain outstanding; this is a development milestone, not a commercial release.
 
-**v0.7.0 quality checkpoint:** nine playable contracts, deterministic simulation separated from rendering, JSON-driven scenarios, 109 automated tests passing on Windows and Linux, and all 27 stars earned in an automated packaged Linux playthrough. Independent human playtesting and native Windows interactive/audio verification remain outstanding; this is a playable development milestone, not a commercial release.
+<a href="https://github.com/nader-naderi/IndustrialDispatch"><img src="https://raw.githubusercontent.com/nader-naderi/IndustrialDispatch/310eb4c9803d5cdb049022d4134bff070a341c15/docs/media/v07-fair-junction.png" alt="Industrial Dispatch v0.7 Fair Junction actual gameplay" width="720"></a>
 
 [Source and project overview](https://github.com/nader-naderi/IndustrialDispatch) · [Windows build (GitHub sign-in required)](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071/artifacts/18385429793) · [CI evidence](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071) · [Quality case study](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/QUALITY_CHECKPOINT.md) · [Architecture](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/ARCHITECTURE.md)
 
@@ -28,7 +28,7 @@ A playable, data-driven logistics puzzle game in **C# / .NET 10 / MonoGame**. I 
 
 A science-fiction FPS in development with Unity 6. My work focuses on player movement, state-driven gameplay, combat interactions, enemy behavior and mission-objective systems.
 
-[View the project and development updates on IndieDB →](https://www.indiedb.com/games/good-morning-sestra-sector4)
+[Watch actual gameplay (12:52)](https://www.indiedb.com/games/good-morning-sestra-sector4/videos/goodmorningsestra-gameplay-indiedb) · [Project and development updates](https://www.indiedb.com/games/good-morning-sestra-sector4)
 
 ## Start here: selected engineering work
 
@@ -41,6 +41,9 @@ Alongside the featured project above, these are the public repositories I recomm
 | [NDR Engine · Foundry](https://github.com/nader-naderi/NDREngine/tree/foundry-v1.0.0) | C++20 engine foundation, ECS storage, jobs and headless simulation | [Linux core/sanitizer tests and Windows Debug/Release builds](https://github.com/nader-naderi/NDREngine/actions/runs/52945894999); live renderer not verified |
 | [SquadRTS](https://github.com/nader-naderi/SquadRTS) | Squad architecture, procedural formations and data-driven configuration | [7 structural checks passed](https://github.com/nader-naderi/SquadRTS/actions/runs/52940258075); Unity execution pending |
 | [SchoolContest](https://github.com/nader-naderi/SchoolContest) | ASP.NET Core MVC examination platform; authorization, timed workflows and transactional persistence | [Architecture](https://github.com/nader-naderi/SchoolContest/tree/docs/recruiter-readme) and [historical isolated CI](https://github.com/nader-naderi/SchoolContest/actions/runs/50459222772); live deployment not verified |
+
+<details>
+<summary><strong>Technical stack and full portfolio map</strong></summary>
 
 ## What I build
 
@@ -66,8 +69,10 @@ My December 2026 portfolio audit covered **80 repositories (49 public)** before 
 
 Restricted client and personal source remains private. The public READMEs distinguish historical implementations from later verification and document which builds, tests, and features have actually been demonstrated.
 
+</details>
+
 ## Let's connect
 
-I am interested in roles where I can contribute to architecture, algorithms, gameplay systems, backend services and engineering tooling, while growing through collaboration on real products.
+I welcome conversations about gameplay, simulation, C#/.NET engineering and systems programming.
 
 **[LinkedIn](https://www.linkedin.com/in/nader-naderi-87baba190/) · [Email](mailto:2200stellaris@gmail.com) · [GitHub](https://github.com/nader-naderi)**
