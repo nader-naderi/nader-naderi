@@ -7,8 +7,27 @@ A concise entry point for recruiters and technical interviewers. I am a C#/.NET 
 | Role | Start here | Look for |
 |---|---|---|
 | C# / backend engineering | [Expression Evaluator](https://github.com/nader-naderi/NDR-Expression-Evaluator) and [SchoolContest](https://github.com/nader-naderi/SchoolContest/tree/docs/recruiter-readme) | Language semantics, diagnostics, data integrity, authorization and test strategy |
-| Gameplay / simulation | [Good Morning, Sestra](https://www.indiedb.com/games/good-morning-sestra-sector4) and [SquadRTS](https://github.com/nader-naderi/SquadRTS) | Gameplay systems, formations, data-driven configuration and prototype boundaries |
+| Gameplay / simulation | [Industrial Dispatch](https://github.com/nader-naderi/IndustrialDispatch), [Good Morning, Sestra](https://www.indiedb.com/games/good-morning-sestra-sector4) and [SquadRTS](https://github.com/nader-naderi/SquadRTS) | Gameplay systems, formations, data-driven configuration and prototype boundaries |
 | C++ / native software | [Arta Engine 2D](https://github.com/nader-naderi/ArtaEngine2D) and [NDR Engine Foundry](https://github.com/nader-naderi/NDREngine/tree/foundry-v1.0.0) | State transitions, fixed timestep, ECS, native platform boundaries, headless testing |
+
+## 0. Industrial Dispatch — AI-assisted development under verification
+
+**Reviewer task:** inspect the deterministic dispatch simulation, JSON contract definition and input-driven playthrough. Compare the row-major and round-robin routing experiments: total throughput stayed equal, while round-robin changed the distribution between sources from 4,994/1 to 2,497/2,498 deliveries over 10,000 ticks.
+
+- [Simulation](https://github.com/nader-naderi/IndustrialDispatch/blob/main/Simulation/DispatchWorld.cs)
+- [Fair routing experiment and tradeoffs](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/FAIR_ROUTING.md)
+- [Quality checkpoint](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/QUALITY_CHECKPOINT.md)
+- [Engineering walkthrough](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/ENGINEERING_WALKTHROUGH.md)
+
+From a checkout with the .NET 10 SDK:
+
+```sh
+dotnet restore IndustrialDispatch.sln
+dotnet test IndustrialDispatch.sln -c Release
+dotnet run --project Tools/LabRunner -c Release -- --campaign Content/Assets/Levels
+```
+
+**Evidence:** [v0.7 post-merge CI](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071) passed 109 tests on Windows and Linux; the packaged Linux game completed nine contracts, earning all 27 stars via scripted keyboard and mouse input. [Windows package](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071/artifacts/18385429793) (GitHub sign-in required, artifact retention applies). The initial project setup and product direction were mine; later implementation was explicitly AI-assisted. Native Windows interactive/audio verification and independent human playtesting remain outstanding. This is a playable development milestone rather than a shipped commercial game.
 
 ## 1. Expression Evaluator — separate syntax from meaning
 
