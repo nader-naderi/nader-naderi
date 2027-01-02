@@ -22,7 +22,9 @@ A playable logistics puzzle game built with **C# / .NET 10 / MonoGame**. I estab
 
 <a href="https://github.com/nader-naderi/IndustrialDispatch"><img src="https://raw.githubusercontent.com/nader-naderi/IndustrialDispatch/310eb4c9803d5cdb049022d4134bff070a341c15/docs/media/v07-fair-junction.png" alt="Industrial Dispatch v0.7 Fair Junction actual gameplay" width="720"></a>
 
-[Source and project overview](https://github.com/nader-naderi/IndustrialDispatch) · [Windows build (GitHub sign-in required)](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071/artifacts/18385429793) · [CI evidence](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071) · [Quality case study](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/QUALITY_CHECKPOINT.md) · [Architecture](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/ARCHITECTURE.md)
+**Try v0.7:** [Windows x64](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071/artifacts/18385429793) · [Linux x64](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071/artifacts/18385183882) (CI packages; GitHub sign-in required; available through 1 April 2027). [Build from source](https://github.com/nader-naderi/IndustrialDispatch#play).
+
+[Project overview](https://github.com/nader-naderi/IndustrialDispatch) · [CI evidence](https://github.com/nader-naderi/IndustrialDispatch/actions/runs/53100442071) · [Quality case study](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/QUALITY_CHECKPOINT.md) · [Architecture](https://github.com/nader-naderi/IndustrialDispatch/blob/main/docs/ARCHITECTURE.md)
 
 ### Good Morning, Sestra
 
